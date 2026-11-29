@@ -594,14 +594,14 @@ Bob Kling,10,4/10/2025,Jack Midkiff,29,4/24/2025
 Natale DiNatale,10,4/10/2025,Jason Cebula,10,4/24/2025
 Stephen Irons,10,4/10/2025,Kevin Nadrowski,31,4/24/2025
 Elyse Scott,11,4/10/2025,Liam Wolfram,1,4/24/2025
-Lora Rose Kenyon,17,4/10/2025,Mark Lyons,23,4/24/2025
+Lora Kenyon,17,4/10/2025,Mark Lyons,23,4/24/2025
 Jason Cebula,2,4/17/2025,Matthew Bergeron,19,4/24/2025
 Thomas Mottram,7,4/17/2025,Mike Conner,9,4/24/2025
 Mark Blachura,7,4/17/2025,Natale DiNatale,34,4/24/2025
 Aaron Summers,3,4/17/2025,Nick Savakis,28,4/24/2025
 Wesley Krombel,5,4/17/2025,Paul Reddell,25,4/24/2025
 Rick Kenyon,7,4/17/2025,PJ Bergeron,4,4/24/2025
-Lora Rose Kenyon,15,4/17/2025,Rick Kenyon,26,4/24/2025
+Lora Kenyon,15,4/17/2025,Rick Kenyon,26,4/24/2025
 Matthew Viens,2,4/17/2025,Robbie Massores,33,4/24/2025
 Matthew Bergeron,5,4/17/2025,Ronnie Galaske,24,4/24/2025
 Tyler Hanson,3,4/17/2025,Skyler Phelan,22,4/24/2025
@@ -633,7 +633,7 @@ Jack Midkiff,5,4/24/2025,Ryan Dolan,29,5/1/2025
 Jason Cebula,0,4/24/2025,Doug Latham,35,5/1/2025
 Kevin Nadrowski,3,4/24/2025,Andrew Brockett,37,5/1/2025
 Liam Wolfram,2,4/24/2025,Dave McHale,38,5/1/2025
-Lora Rose Kenyon,15,4/24/2025,Mike Rocco,41,5/1/2025
+Lora Kenyon,15,4/24/2025,Mike Rocco,41,5/1/2025
 Mark Lyons,0,4/24/2025,Errol Matthews,42,5/1/2025
 Matthew Bergeron,5,4/24/2025,Thomas Mottram,43,5/1/2025
 Mike Conner,0,4/24/2025,Jacek Trelski,44,5/1/2025
@@ -694,7 +694,7 @@ Jason Cebula,0,5/8/2025,Jacek Trelski,38,5/15/2025
 Jessica Millar,19,5/8/2025,Nick Savakis,37,5/15/2025
 Jon Mas,4,5/8/2025,David Brewer,44,5/15/2025
 Liam Wolfram,1,5/8/2025,Bob Kling,47,5/15/2025
-Lora Rose Kenyon,13,5/8/2025,Dorian Zawisza,45,5/15/2025
+Lora Kenyon,13,5/8/2025,Dorian Zawisza,45,5/15/2025
 Matthew Viens,2,5/8/2025,Stephen Irons,48,5/15/2025
 Mike Conner,3,5/8/2025,Dave Smith,49,5/15/2025
 Neuton Matthews,3,5/8/2025,Doug Latham,50,5/15/2025
@@ -736,7 +736,7 @@ David Brewer,14,5/15/2025,Errol Matthews,45,6/5/2025
 Bob Kling,11,5/15/2025,Jacek Trelski,51,6/5/2025
 Dorian Zawisza,10,5/15/2025,Jack Midkiff,35,6/5/2025
 Stephen Irons,11,5/15/2025,Jason Cebula,2,6/5/2025
-Lora Rose Kenyon,13,5/15/2025,Liam Wolfram,5,6/5/2025
+Lora Kenyon,13,5/15/2025,Liam Wolfram,5,6/5/2025
 Dave Smith,5,5/15/2025,Mark Lyons,9,6/5/2025
 Doug Latham,10,5/15/2025,Matthew Bergeron,26,6/5/2025
 Jessica Millar,18,5/15/2025,Matthew Viens,7,6/5/2025
@@ -765,7 +765,7 @@ Andrew Brockett,6,5/29/2025,Rick Kenyon,11,6/12/2025
 Doug Latham,11,5/29/2025,Tyler Hanson,12,6/12/2025
 Elyse Scott,10,5/29/2025,Jack Midkiff,14,6/12/2025
 Dorian Zawisza,10,5/29/2025,Liam Wolfram,16,6/12/2025
-Lora Rose Kenyon,13,5/29/2025,PJ Bergeron,18,6/12/2025
+Lora Kenyon,13,5/29/2025,PJ Bergeron,18,6/12/2025
 Jacek Trelski,10,5/29/2025,Jacek Trelski,22,6/12/2025
 David Brewer,14,5/29/2025,Andrew Brockett,35,6/12/2025
 Andrew Brockett,6,6/5/2025,Dave Smith,36,6/12/2025
@@ -1094,7 +1094,7 @@ David Brewer,9,8/21/2025,Mike Conner,4,4/9/2026
 Doug Latham,9,8/21/2025,Mike Mach,30,4/9/2026
 Errol Matthews,9,8/21/2025,Mike Rocco,33,4/9/2026
 Jose Estrada,10,8/21/2025,Nick Savakis,28,4/9/2026
-Lora Rose Kenyon,10,8/21/2025,Peter Zaffina,35,4/9/2026
+Lora Kenyon,10,8/21/2025,Peter Zaffina,35,4/9/2026
 Jessica Millar,17,8/21/2025,PJ Bergeron,2,4/9/2026
 Bryan Smith,0,8/28/2025,Rick Kenyon,18,4/9/2026
 Jason Cebula,0,8/28/2025,Ryan Dolan,13,4/9/2026
@@ -1179,7 +1179,7 @@ Nick Savakis,6,4/2/2026,Tim Breault,13,4/30/2026
 Bob Kling,7,4/2/2026,Tyler Hanson,10,4/30/2026
 Matthew Dahlmeyer,8,4/2/2026,Wesley Krombel,11,4/30/2026
 Natale DiNatale,8,4/2/2026,William Elwell,3,4/30/2026
-Lora Rose Kenyon,9,4/2/2026,Tyler Hanson,2,5/7/2026
+Lora Kenyon,9,4/2/2026,Tyler Hanson,2,5/7/2026
 Andrei Alekseiko,10,4/2/2026,Tim Breault,3,5/7/2026
 Doug Latham,11,4/2/2026,PJ Bergeron,5,5/7/2026
 Peter Zaffina,15,4/2/2026,Dave McHale,6,5/7/2026
@@ -1197,7 +1197,7 @@ Ian Davila,3,4/9/2026,Natale DiNatale,31,5/7/2026
 Jack Midkiff,5,4/9/2026,Brian Walendziak,36,5/7/2026
 Jason Cebula,2,4/9/2026,David Brewer,37,5/7/2026
 Liam Wolfram,1,4/9/2026,Peter Zaffina,39,5/7/2026
-Lora Rose Kenyon,7,4/9/2026,Robbie Massores,41,5/7/2026
+Lora Kenyon,7,4/9/2026,Robbie Massores,41,5/7/2026
 Mark Blachura,7,4/9/2026,Ryan Dolan,42,5/7/2026
 Matthew Bergeron,5,4/9/2026,Dave Smith,43,5/7/2026
 Matthew Dahlmeyer,7,4/9/2026,Skyler Phelan,2,5/14/2026
@@ -1227,7 +1227,7 @@ Elias Bitzarakis,6,4/16/2026,Errol Matthews,44,5/21/2026
 Elyse Scott,9,4/16/2026,Jack Midkiff,19,5/21/2026
 Errol Matthews,7,4/16/2026,Jason Cebula,1,5/21/2026
 Jack Midkiff,7,4/16/2026,Liam Wolfram,18,5/21/2026
-Jason Cebula,1,4/16/2026,Lora Rose Kenyon,42,5/21/2026
+Jason Cebula,1,4/16/2026,Lora Kenyon,42,5/21/2026
 Liam Wolfram,0,4/16/2026,Mark Anschultz,35,5/21/2026
 Matthew Dahlmeyer,7,4/16/2026,Mark Blachura,32,5/21/2026
 Matthew Viens,2,4/16/2026,Matthew Bergeron,26,5/21/2026
@@ -1263,7 +1263,7 @@ Liam Wolfram,0,4/23/2026,Aaron Summers,34,5/28/2026
 Mark Blachura,7,4/23/2026,Doug Latham,47,5/28/2026
 Matthew Bergeron,5,4/23/2026,Jack Midkiff,37,5/28/2026
 Matthew Dahlmeyer,8,4/23/2026,Jake Shepherd,39,5/28/2026
-Matthew Viens,3,4/23/2026,Lora Rose Kenyon,43,5/28/2026
+Matthew Viens,3,4/23/2026,Lora Kenyon,43,5/28/2026
 Mike Conner,0,4/23/2026,Mark Blachura,42,5/28/2026
 Mike Rocco,8,4/23/2026,Matthew Bergeron,41,5/28/2026
 Mike Sirois,6,4/23/2026,Matthew Viens,15,5/28/2026
@@ -1345,7 +1345,7 @@ Wesley Krombel,2,5/14/2026,Bryan Smith,37,6/18/2026
 David Brewer,9,5/14/2026,Mike Rocco,39,6/18/2026
 Natale DiNatale,8,5/14/2026,Jake Shepherd,43,6/18/2026
 Bryan Smith,2,5/14/2026,Ryan Dolan,45,6/18/2026
-Matthew Bergeron,6,5/14/2026,Lora Rose Kenyon,47,6/18/2026
+Matthew Bergeron,6,5/14/2026,Lora Kenyon,47,6/18/2026
 Tyler Hanson,1,5/14/2026,Errol Matthews,49,6/18/2026
 PJ Bergeron,1,5/14/2026,Jorell Gonzalez,51,6/18/2026
 Bob Kling,7,5/14/2026,Jose Estrada,52,6/18/2026
@@ -1369,7 +1369,7 @@ Jason Cebula,-1,5/21/2026,Mike Rocco,16,6/25/2026
 Jessica Millar,15,5/21/2026,Neuton Matthews,13,6/25/2026
 Justin Folsom,7,5/21/2026,PJ Bergeron,5,6/25/2026
 Liam Wolfram,1,5/21/2026,Robbie Massores,48,6/25/2026
-Lora Rose Kenyon,7,5/21/2026,Ryan Dolan,9,6/25/2026
+Lora Kenyon,7,5/21/2026,Ryan Dolan,9,6/25/2026
 Mark Anschultz,9,5/21/2026,Skyler Phelan,19,6/25/2026
 Mark Blachura,6,5/21/2026,Tim Breault,14,6/25/2026
 Matthew Bergeron,6,5/21/2026,Tyler Hanson,42,6/25/2026
@@ -1409,7 +1409,7 @@ Doug Latham,12,5/28/2026,David Brewer,51,7/11/2026
 Jack Midkiff,4,5/28/2026,Duncan Farquharson,10,7/11/2026
 Jake Shepherd,9,5/28/2026,Errol Matthews,27,7/11/2026
 Jose Estrada,10,5/28/2026,Jackson Meyers,17,7/11/2026
-Lora Rose Kenyon,7,5/28/2026,Jorell Gonzalez,56,7/11/2026
+Lora Kenyon,7,5/28/2026,Jorell Gonzalez,56,7/11/2026
 Mark Blachura,6,5/28/2026,Liam Wolfram,34,7/11/2026
 Matthew Bergeron,6,5/28/2026,Mark Anschultz,20,7/11/2026
 Matthew Viens,3,5/28/2026,Mark Blachura,24,7/11/2026
@@ -1501,7 +1501,7 @@ Bryan Smith,3,6/18/2026,Wesley Krombel,7,7/30/2026
 Mike Rocco,5,6/18/2026,William Elwell,5,7/30/2026
 Jake Shepherd,8,6/18/2026,Bob Kling,24,8/6/2026
 Ryan Dolan,5,6/18/2026,Bryan Smith,17,8/6/2026
-Lora Rose Kenyon,7,6/18/2026,Dave McHale,28,8/6/2026
+Lora Kenyon,7,6/18/2026,Dave McHale,28,8/6/2026
 Michael MacDonald,7,6/18/2026,Dave Smith,18,8/6/2026
 Errol Matthews,8,6/18/2026,David Brewer,47,8/6/2026
 Jorell Gonzalez,15,6/18/2026,Doug Latham,53,8/6/2026
@@ -1511,7 +1511,7 @@ Bob Kling,6,6/25/2026,Jason Cebula,6,8/6/2026
 Bryan Smith,3,6/25/2026,Joe Sauer,11,8/6/2026
 Dave McHale,4,6/25/2026,Jon Mas,15,8/6/2026
 Dave Smith,3,6/25/2026,Liam Wolfram,3,8/6/2026
-David Brewer,8,6/25/2026,Lora Rose Kenyon,27,8/6/2026
+David Brewer,8,6/25/2026,Lora Kenyon,27,8/6/2026
 Duncan Farquharson,0,6/25/2026,Mark Anschultz,20,8/6/2026
 Errol Matthews,7,6/25/2026,Matthew Viens,14,8/6/2026
 Ian Davila,4,6/25/2026,Mike Rocco,39,8/6/2026
@@ -1532,7 +1532,7 @@ Ryan Dolan,3,6/25/2026,Jason Cebula,1,8/13/2026
 Skyler Phelan,1,6/25/2026,Jose Estrada,35,8/13/2026
 Tim Breault,4,6/25/2026,Justin Folsom,22,8/13/2026
 Tyler Hanson,0,6/25/2026,Liam Wolfram,6,8/13/2026
-Wesley Krombel,0,6/25/2026,Lora Rose Kenyon,46,8/13/2026
+Wesley Krombel,0,6/25/2026,Lora Kenyon,46,8/13/2026
 William Elwell,0,6/25/2026,Mark Anschultz,52,8/13/2026
 William Stewart,0,6/25/2026,Mark Blachura,13,8/13/2026
 Aaron Summers,2,7/2/2026,Matthew Viens,24,8/13/2026
@@ -1557,7 +1557,7 @@ Neuton Matthews,1,7/2/2026,William Elwell,5,8/20/2026
 Peter Zaffina,11,7/2/2026,Jack Midkiff,22,8/20/2026
 PJ Bergeron,2,7/2/2026,Rick Kenyon,20,8/20/2026
 Rick Ardito,5,7/2/2026,Ryan Dolan,17,8/20/2026
-Ryan Dolan,2,7/2/2026,Lora Rose Kenyon,35,8/20/2026
+Ryan Dolan,2,7/2/2026,Lora Kenyon,35,8/20/2026
 Tim Breault,3,7/2/2026,Wesley Krombel,27,8/20/2026
 Tyler Hanson,-1,7/2/2026,Jose Estrada,46,8/20/2026
 Wesley Krombel,0,7/2/2026,Dave Smith,39,8/20/2026
@@ -1577,11 +1577,11 @@ Skyler Phelan,2,7/4/2026,Joe Sauer,18,8/27/2026
 Dave Smith,3,7/4/2026,Jackson Meyers,20,8/27/2026
 Ryan Dolan,3,7/4/2026,Rick Kenyon,22,8/27/2026
 Tim Breault,3,7/4/2026,Jack Midkiff,26,8/27/2026
-Ian Davila,4,7/4/2026,Lora Rose Kenyon,27,8/27/2026
+Ian Davila,4,7/4/2026,Lora Kenyon,27,8/27/2026
 Rick Ardito,4,7/4/2026,Mark Anschultz,31,8/27/2026
 Kevin Nadrowski,5,7/4/2026,Matthew Viens,34,8/27/2026
 Justin Folsom,6,7/4/2026,Tyler Hanson,35,8/27/2026
-Lora Rose Kenyon,6,7/4/2026,Justin Folsom,39,8/27/2026
+Lora Kenyon,6,7/4/2026,Justin Folsom,39,8/27/2026
 David Brewer,8,7/4/2026,Doug Latham,40,8/27/2026
 Errol Matthews,8,7/4/2026,Bryan Smith,41,8/27/2026
 Rocky Arena,8,7/4/2026,Dave Smith,42,8/27/2026
@@ -1705,7 +1705,7 @@ Joe Sauer,3,8/6/2026,,,
 Jon Mas,3,8/6/2026,,,
 Liam Wolfram,0,8/6/2026,,,
 Logan Neidt,2,8/6/2026,,,
-Lora Rose Kenyon,6,8/6/2026,,,
+Lora Kenyon,6,8/6/2026,,,
 Mark Anschultz,4,8/6/2026,,,
 Matthew Viens,3,8/6/2026,,,
 Mike Rocco,4,8/6/2026,,,
@@ -1726,7 +1726,7 @@ Jackson Meyers,2,8/13/2026,,,
 Jose Estrada,10,8/13/2026,,,
 Justin Folsom,3,8/13/2026,,,
 Liam Wolfram,0,8/13/2026,,,
-Lora Rose Kenyon,5,8/13/2026,,,
+Lora Kenyon,5,8/13/2026,,,
 Mark Anschultz,5,8/13/2026,,,
 Mark Blachura,3,8/13/2026,,,
 Matthew Viens,3,8/13/2026,,,
@@ -1755,7 +1755,7 @@ William Elwell,-1,8/20/2026,,,
 Jack Midkiff,3,8/20/2026,,,
 Rick Kenyon,2,8/20/2026,,,
 Ryan Dolan,-2,8/20/2026,,,
-Lora Rose Kenyon,5,8/20/2026,,,
+Lora Kenyon,5,8/20/2026,,,
 Wesley Krombel,2,8/20/2026,,,
 Jose Estrada,10,8/20/2026,,,
 Dave Smith,4,8/20/2026,,,
@@ -1775,7 +1775,7 @@ Joe Sauer,2,8/27/2026,,,
 Jackson Meyers,3,8/27/2026,,,
 Rick Kenyon,3,8/27/2026,,,
 Jack Midkiff,3,8/27/2026,,,
-Lora Rose Kenyon,4,8/27/2026,,,
+Lora Kenyon,4,8/27/2026,,,
 Mark Anschultz,4,8/27/2026,,,
 Matthew Viens,3,8/27/2026,,,
 Tyler Hanson,0,8/27/2026,,,
