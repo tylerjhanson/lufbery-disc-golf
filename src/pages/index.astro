@@ -257,6 +257,15 @@ type HomeEvent = {
   time: string;
   title: string;
   location?: string;
+  url?: string;
+};
+
+const safariEvent = {
+  dateKey: "2026-12-31",
+  date: "Thursday, Dec 31",
+  time: "9:00 a.m.",
+  title: "Safari Triples/Doubles",
+  url: "https://udisc.com/events/lufbery-league-safari-random-doubles-triples-p6Rxma/about",
 };
 
 type HomeEventOverride = {
@@ -355,6 +364,11 @@ function buildFallbackUpcomingEvents(startDate = new Date(), count = 5): HomeEve
     const candidate = new Date(start.getTime() + offset * 24 * 60 * 60 * 1000);
     const day = candidate.getUTCDay();
     const monthIndex = candidate.getUTCMonth();
+
+    if (getIsoDateKey(candidate) === safariEvent.dateKey) {
+      events.push(safariEvent);
+      continue;
+    }
 
     if (day === 0) {
       const event = applyHomeEventOverride(candidate, {
@@ -1284,10 +1298,11 @@ const fallbackUpcomingEvents = buildFallbackUpcomingEvents();
           id="eventsList"
           class="event-list"
           data-fallback-events={JSON.stringify(fallbackUpcomingEvents)}
+          data-special-event={JSON.stringify(safariEvent)}
           data-schedule-url={udiscScheduleUrl}
         >
           {fallbackUpcomingEvents.map((event) => (
-            <a class="event-item" href={udiscScheduleUrl} target="_blank" rel="noopener">
+            <a class="event-item" href={event.url || udiscScheduleUrl} target="_blank" rel="noopener">
               <p class="event-date">{event.date}</p>
               <p class="event-time">{event.time}</p>
               <p class="event-title">{event.title}</p>
@@ -1393,7 +1408,8 @@ const fallbackUpcomingEvents = buildFallbackUpcomingEvents();
       const eventsList = document.getElementById("eventsList");
       if (!eventsList) return;
 
-      const CALENDAR_CACHE_KEY = "fa_home_upcoming_events_v3";
+      const CALENDAR_CACHE_KEY = "fa_home_upcoming_events_v4";
+      const specialEvent = JSON.parse(eventsList.getAttribute("data-special-event") || "null");
       const EVENT_LIMIT = 5;
       const DEFAULT_SCHEDULE_URL = "https://udisc.com/leagues/lufbery-league-NS86wI/schedule";
       const scheduleUrl = eventsList.getAttribute("data-schedule-url") || DEFAULT_SCHEDULE_URL;
@@ -1466,8 +1482,9 @@ const fallbackUpcomingEvents = buildFallbackUpcomingEvents();
               december: "12",
             };
 
-            const year = monthMatch[3] || String(new Date().getFullYear());
+            const now = new Date();
             const month = monthMap[monthMatch[1].toLowerCase()];
+            const year = monthMatch[3] || String(now.getFullYear() + (now.getMonth() === 11 && month === "01" ? 1 : 0));
             const day = String(Number(monthMatch[2])).padStart(2, "0");
 
             if (month) return `${year}-${month}-${day}`;
@@ -1503,6 +1520,7 @@ const fallbackUpcomingEvents = buildFallbackUpcomingEvents();
         return events
           .filter((event) => !isCanceledHomeEvent(event))
           .map((event) => ({
+            dateKey: getEventDateKey(event),
             date: event.date || event.dateText || event.startDate || event.start || "",
             time: formatEventTime(event.time || event.timeText || ""),
             title: event.title || event.summary || event.name || "League event",
@@ -1595,6 +1613,11 @@ function buildGeneratedEvents(count = EVENT_LIMIT) {
     const day = candidate.getDay();
     const monthIndex = candidate.getMonth();
 
+    if (specialEvent && getDateKey(candidate) === specialEvent.dateKey) {
+      events.push(specialEvent);
+      continue;
+    }
+
     if (day === 0) {
       const event = applyHomeEventOverride(candidate, {
         date: formatDisplayDate(candidate),
@@ -1637,7 +1660,17 @@ function buildGeneratedEvents(count = EVENT_LIMIT) {
       }
 
       function renderEvents(events) {
-        const normalizedEvents = normalizeEvents(events).slice(0, EVENT_LIMIT);
+        let normalizedEvents = normalizeEvents(events);
+
+        if (specialEvent) {
+          normalizedEvents = normalizedEvents.filter((event) => event.url !== specialEvent.url && !(event.dateKey === specialEvent.dateKey && event.title === specialEvent.title));
+          if (getDateKey(new Date()) <= specialEvent.dateKey) {
+            const nextIndex = normalizedEvents.findIndex((event) => event.dateKey > specialEvent.dateKey);
+            normalizedEvents.splice(nextIndex < 0 ? normalizedEvents.length : nextIndex, 0, specialEvent);
+          }
+        }
+
+        normalizedEvents = normalizedEvents.slice(0, EVENT_LIMIT);
 
         if (!normalizedEvents.length) {
           renderEmpty("No upcoming events are available right now.");
